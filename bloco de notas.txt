@@ -1,0 +1,57 @@
+.disco img {
+    width: 100%;
+    height: 100%;
+    max-width: 280px; /* Ajuste conforme necessário */
+    max-height: 280px;
+    object-fit: cover; /* Mantém a proporção sem distorcer */
+    object-position: center;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Ajuste na div .disco para comportar melhor as imagens */
+.disco {
+    max-width: var(--caixa-largura);
+    width: 100%;
+    min-height: 280px; /* Altura mínima para comportar a imagem */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(222, 204, 176);
+}
+
+/* Ajuste na div .caixa1 */
+.caixa1 {
+    width: 300px;
+    min-height: 400px; /* Aumentado para comportar todo o conteúdo */
+}
+<?php 
+    $nome = $_POST["nome"];
+    $sobrenome = $_POST["sobrenome"];
+    $email = $_POST["email"];
+    $senha = $_POST["senha"];
+
+
+    ?>
+    if($conta > 0){
+        echo "Campos vazios, preencha todos os campos";
+    }else{
+
+    echo "nome: $nome ";
+    echo "sobrenome: $sobrenome ";
+    echo "email: $email ";
+    echo "senha: $senha ";
+    }
+    if (isset($_POST['submit'])) {
+ if (strcmp($_POST["nome"], ''))
+ echo "Olá " . $_POST["nome"];
+ else
+ echo "Não foi digitado o nome";
+ if (strcmp($_POST["email"], ''))
+ echo " (email: " . $_POST["email"] . ")<br><br>";
+ else
+ echo " (email não especificado)<br><br>";
+ if (isset($_POST["sistema"]))
+ echo "O sistema operacional é: " . $_POST["sistema"] . "<br><br>";
+ else
+ echo "Não foi selecionado o sistema operacional <br><br>";

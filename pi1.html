@@ -1,0 +1,115 @@
+<!--Trabalho de Mikael Alano e Guilherme Correa-->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"><!--link do bootstrap -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="imagens/disco.png">
+</head>
+<body class="bg-secondary">
+  
+
+<div class="d-flex">
+
+
+  <div class="bg-dark text-white p-3 caixa-esquerda d-flex flex-column vh-100">
+    <h4><a href="index.html" class="text-white">Menu</a></h4>
+    <ul class="nav flex-column">
+      <li class="nav-item">
+        <details>
+          <summary class="nav-link text-white m-1 animacao">Discos</summary>
+          <ul class="nav flex-column ms-3">
+            <li class="nav-item">
+              <a href="bt1.html" class="nav-link text-white btn btn-outline-warning m-1 animacao">MPB</a>
+            </li>
+            <li class="nav-item">
+              <a href="bt2.html" class="nav-link text-white btn btn-outline-success m-1 animacao">Reggae</a>
+            </li>
+            <li class="nav-item">
+              <a href="bt3.html" class="nav-link text-white btn btn-outline-info m-1 animacao">Classicas</a>
+            </li>
+            <li class="nav-item">
+              <a href="bt4.html" class="nav-link text-white btn btn-outline-primary m-1 animacao">Jazz</a>
+            </li>
+            <li class="nav-item">
+              <a href="bt5.html" class="nav-link text-white btn btn-outline-danger m-1 animacao">Sertanejo</a>
+            </li>
+          </ul>
+          
+      </li>
+      <li class="nav-item">
+        <a href="pi1.html" class="nav-link text-white m-1 animacao">Login</a>
+      </li>
+      <li class="nav-item">
+        <a href="pi2.html" class="nav-link text-white m-1 animacao">Cadastro</a>
+      </li>
+      <li class="nav-item">
+        <a href="disco.html" class="nav-link text-white m-1 animacao">Adicionar Discos</a>
+      </li>
+      <li class="nav-item">
+        <a href="discos.php" class="nav-link text-white m-1 animacao">Lista de Discos</a>
+      </li>
+    </ul>
+    <div class="loader mx-auto mt-auto">
+  <div class="loader__bar"></div>
+  <div class="loader__bar"></div>
+  <div class="loader__bar"></div>
+  <div class="loader__bar"></div>
+  <div class="loader__bar"></div>
+  <div class="loader__ball"></div>
+</div>
+  </div>
+
+  
+
+   
+  <div class="p-4 mt-4 container-fluid flex-column ">
+    
+    
+    <div class="card p-3 bg-dark">
+      <p class="d-flex flex-column align-items-center card bg-light text-dark mx-auto h3 p-2">Login</p>
+      
+    <form action="form1.php" method="GET">
+
+      <div class="form-floating m-2">
+       <input type="text" class="form-control" name="nome" placeholder="Seu nome">
+       <label for="nome">Seu nome</label>
+      </div>
+
+      
+      <div class="form-floating m-2">
+        <input type="text" class="form-control" name="sobrenome" placeholder="Seu sobrenome" >
+        <label for="sobrenome">Sobrenome</label>
+      </div>
+
+      <div class="form-floating m-2">
+        <input type="email" class="form-control" name="email" placeholder="Seu email">
+        <label for="email">Email</label>
+      </div>
+
+      <div class="form-floating m-2">
+        <input type="password" class="form-control" name="senha" placeholder="Sua senha" minlength="1" maxlength="8">
+        <label for="senha">Senha</label>
+      </div>
+      
+      
+      <button type="submit" name="submit" value="submit" class="btn btn-outline-success m-2">Entrar</button>
+      <button type="reset" class="btn btn-outline-danger m-2">Limpar</button>
+      <a href="pi2.html" class="btn btn-outline-light m-2">Não tenho uma conta</a>
+    
+    </form>
+  </div>
+  </div>
+ 
+
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+
+</body>
+
+</html>
